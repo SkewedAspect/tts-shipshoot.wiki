@@ -1,4 +1,6 @@
-You find yourself in a dimly lit room of some kind. You have a vague sense of having fallen, but find yourself standing comfortably. Before you is a hooded figure. Or at least, an approximation of one. With a flash of panic you realize it's constructed out of small, writhing black tentacles. The tentacles themselves seem almost made of shadow, and yes the figure before you seems quite solid. When it speaks it makes no noise, but instead you hear the words echo in your mind.
+You find yourself in a dimly lit room of some kind. You have a vague memory of having fallen, but to your surprise find yourself sitting comfortably in a padded wooden chair. Lining the walls around you are shelves of books, while behind you a single large tomb stands on a pedestal, with a large quill next to it. 
+
+Before you is a hooded figure. Or, you realize with a flash of panic, an approximation of one. The figure is constructed out of small, writhing black tentacles. The tentacles themselves seem almost made of shadow, and yet the figure before you seems quite solid. When it speaks it makes no noise, but instead you hear the words echo in your mind.
 
 > You are confused my child. Allow me to offer assistance.
 
