@@ -29,3 +29,7 @@ To get things setup correctly, you will need to set the path to `~/some_path/tts
 [[images/tts-settings1.png]]
 
 Once this is setup, you should be good to go!
+
+## But I use Sublime Text!
+
+That's okay, there's a [plugin for Sublime Text 3](https://packagecontrol.io/packages/Tabletop%20Simulator%20Lua) that allows for pulling scripts from and pushing scripts to TTS.
