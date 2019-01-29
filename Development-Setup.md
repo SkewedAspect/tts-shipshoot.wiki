@@ -26,6 +26,6 @@ _(You can have only one include path, so handling that is up to you. For now, we
 
 To get things setup correctly, you will need to set the path to `~/some_path/tts-shipshoot/src/scripts/include`. It should look something like this:
 
-[[images/tts-settings.png]]
+[[images/tts-settings1.png]]
 
 Once this is setup, you should be good to go!
