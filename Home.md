@@ -14,8 +14,8 @@ As the figure speaks, you find yourself relaxing. You sense you've heard of some
 
 In front of the figure glowing purple runes appear:
 
-* [Getting Started](https://github.com/SkewedAspect/tts-shipshoot/wiki/getting_started)
-* [Development Setup](https://github.com/SkewedAspect/tts-shipshoot/wiki/development_setup)
-* [Rules](https://github.com/SkewedAspect/tts-shipshoot/wiki/rules)
+* [Getting Started](https://github.com/SkewedAspect/tts-shipshoot/wiki/Getting-Started)
+* [Development Setup](https://github.com/SkewedAspect/tts-shipshoot/wiki/Development-Setup)
+* [Rules](https://github.com/SkewedAspect/tts-shipshoot/wiki/Rules)
 
 > Please, make a selection.
